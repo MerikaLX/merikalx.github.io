@@ -5,6 +5,16 @@
     <loc>https://merikalx.github.io/</loc>
 
     <image:image>
+      <image:loc>https://merikalx.github.io/profile.png</image:loc>
+      <image:title>Merika LX logo</image:title>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://merikalx.github.io/banner.png</image:loc>
+      <image:title>Merika LX banner</image:title>
+    </image:image>
+
+    <image:image>
       <image:loc>https://merikalx.github.io/gallery/merikalx-gbpusd-short-signal-1h-chart.png</image:loc>
       <image:title>GBP/USD Short Signal (1H)</image:title>
       <image:caption>GBP/USD 1-hour chart showing a MerikaLX short trade signal with entry, stop loss, and three take-profit targets.</image:caption>
